@@ -33,7 +33,7 @@ export default function AttendancePage() {
     const [loading, setLoading] = useState<boolean>(false)
     const [error, setError] = useState<string | null>(null)
 
-    const limit = 5
+    const limit = 10
 
 
     const loadAttendance = async (id?: string): Promise<void> => {

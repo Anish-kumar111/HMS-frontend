@@ -4,9 +4,10 @@ import { useNavigate } from "react-router-dom"
 import axios from "axios"
 
 interface Props {
-  employee: any
+  employee: object
   employeeId: number
   onClose: () => void
+  loadSummary: () => void
 }
 
 interface Attendance {
@@ -20,6 +21,7 @@ export default function AttendanceCalendar({
   employee,
   employeeId,
   onClose,
+  loadSummary
 }: Props) {
 
   const [attendance, setAttendance] = useState<Attendance[]>([])
@@ -110,6 +112,7 @@ export default function AttendanceCalendar({
       ])
 
       setSelectedDate(null)
+      loadSummary()
 
 
 

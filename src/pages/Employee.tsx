@@ -270,6 +270,7 @@ export default function EmployeesPage() {
 
       setShowFormModal(false)
       loadEmployees()
+      loadSummary()
 
     } catch (err: unknown) {
 
@@ -312,6 +313,7 @@ export default function EmployeesPage() {
 
       setShowDeleteModal(false)
       loadEmployees()
+      loadSummary()
 
     } catch (err: unknown) {
 
@@ -454,6 +456,7 @@ export default function EmployeesPage() {
                 employee={selectedEmployee}
                 employeeId={selectedEmployeeId}
                 onClose={() => setShowCalendar(false)}
+                loadSummary={loadSummary}
               />
 
             )}
