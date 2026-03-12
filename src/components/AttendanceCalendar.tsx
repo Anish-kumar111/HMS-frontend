@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom"
 import axios from "axios"
 
 interface Props {
-  employee: object
+  employee: any
   employeeId: number
   onClose: () => void
   loadSummary: () => void
